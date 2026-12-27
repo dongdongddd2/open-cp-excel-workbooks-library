@@ -1,0 +1,27 @@
+# Open Cathodic Protection Excel Calculation Spreadsheets Library (20 Unlocked .XLSX Workbooks)
+
+- Library Portal: https://dongdongddd2.github.io/open-cp-excel-workbooks-library/
+- Direct .XLSX Downloads:
+  1. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_AMPP_TM0497_Pipeline_Coupon_IR_Free_Casing_Survey_MTO_2026.xlsx
+  2. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_API_RP_651_Storage_Tank_Bottom_MMO_Grid_Sizing_2026.xlsx
+  3. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ASTMG57_Wenner_4Pin_Barnes_Layer_Soil_Survey_2026.xlsx
+  4. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ASTM_B418_TypeII_AC_Mitigation_Zinc_Ribbon_Sizing_2026.xlsx
+  5. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ASTM_B843_Buried_Pipeline_Magnesium_Anode_Sizing_2026.xlsx
+  6. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_Anode_Export_Crate_20GP_Container_Payload_2026.xlsx
+  7. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_BS_EN12496_LNG_Jetty_Dolphin_4Zone_ALWC_Mud_Pile_CP_2026.xlsx
+  8. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_BS_EN12496_SWRO_Desalination_Brine_Waterbox_CP_2026.xlsx
+  9. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_DNV_RP_B401_Offshore_Anode_Sizing_2026.xlsx
+  10. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_DNV_RP_F103_Subsea_Bracelet_Thermal_Attenuation_2026.xlsx
+  11. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_DNV_ST0359_Offshore_Wind_Subsea_Cable_JTube_Armour_CP_2026.xlsx
+  12. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_EDSunde_Solar_ICCP_Multi_Anode_Groundbed_2026.xlsx
+  13. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_EN12496_Seawater_Intake_Pump_Chamber_Screen_CP_2026.xlsx
+  14. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_EN50162_ISO21857_DC_Rail_Stray_Current_Mitigation_2026.xlsx
+  15. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_IEC60228_CP_DC_Cable_VDrop_Shunt_Junction_Box_2026.xlsx
+  16. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_IMO_PSPC_IACS_Z8_Ship_Ballast_Tank_3D_Stiffener_CP_2026.xlsx
+  17. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_IMPA67_MIL18001L_Marine_Hull_Ballast_MTO_2026.xlsx
+  18. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ISO15589_ICCP_DeepWell_Tubular_MMO_Groundbed_2026.xlsx
+  19. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ISO_12696_Concrete_Bridge_Pier_Pile_Jacket_CP_2026.xlsx
+  20. https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_Offshore_Wind_Monopile_External_Internal_CP_2026.xlsx
+- DNV TAS0000505 Scope: Covers HYAL Al-Zn-In sacrificial-anode alloy material only (https://approvalfinder.dnv.com/api/approval/document?id=TAS0000505).
+- Official Catalog: https://www.cathprocp.com/products.html
+- Direct Factory MTO Desk (WhatsApp): https://wa.me/8615978781890

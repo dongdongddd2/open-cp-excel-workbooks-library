@@ -1,0 +1,882 @@
+[
+  {
+    "filename": "CathPro_AMPP_TM0497_Pipeline_Coupon_IR_Free_Casing_Survey_MTO_2026.xlsx",
+    "sheet_title": "Pipeline Survey & Casing MTO",
+    "headline": "CathPro Open Engineering Workbook — AMPP TM0497 & ISO 15589-1 Pipeline IR-Free Coupon Survey & Cased-Crossing MTO",
+    "size_kb": 8.0,
+    "formula_count": 12,
+    "sample_formulas": [
+      {
+        "cell": "B19",
+        "label": "Soil IR-Drop Measurement Error",
+        "formula": "=ABS(B9-B10)",
+        "cached": "165.0"
+      },
+      {
+        "cell": "B20",
+        "label": "Cathodic Polarization Decay Shift",
+        "formula": "=B11-B10",
+        "cached": "335.0"
+      },
+      {
+        "cell": "B21",
+        "label": "ISO 15589-1 / AMPP Criterion Verdict",
+        "formula": "=IF(B10<-1200,\"OVERPROTECTION DISBONDMENT RISK\",IF(B10<=-850,\"PASS (-850 mV CSE Instant-Off)\",IF(B20>=100,\"PASS (100 mV Polarization Shift)\",\"UNDERPROTECTED\")))",
+        "cached": "PASS (-850 mV CSE Instant-Off)"
+      },
+      {
+        "cell": "B22",
+        "label": "Carrier-to-Casing Potential Separation",
+        "formula": "=ABS(B9-B12)",
+        "cached": "15.0"
+      },
+      {
+        "cell": "B23",
+        "label": "Cased-Crossing Diagnostic Verdict",
+        "formula": "=IF(B22<25,\"METALLIC SHORT RISK (<25 mV)\",IF(B22<=180,\"ELECTROLYTIC ANNULUS COUPLING\",\"ISOLATED CASING (>180 mV)\"))",
+        "cached": "METALLIC SHORT RISK (<25 mV)"
+      }
+    ],
+    "display_title": "AMPP TM0497 & ISO 15589-1 Buried Pipeline IR-Free Coupon Survey, Cased-Crossing Short & Route MTO Workbook",
+    "std": "AMPP TM0497 · ISO 15589-1",
+    "calc_url": "https://dongdongddd2.github.io/pipeline-casing-short-ir-free-survey-calculator/",
+    "prod_url": "https://www.cathprocp.com/cathodic-protection-test-stations.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_AMPP_TM0497_Pipeline_Coupon_IR_Free_Casing_Survey_MTO_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_API_RP_651_Storage_Tank_Bottom_MMO_Grid_Sizing_2026.xlsx",
+    "sheet_title": "API 651 Tank Bottom CP",
+    "headline": "CathPro Open Engineering Workbook — API RP 651 Aboveground Storage Tank Bottom MMO Ribbon Grid Sizing",
+    "size_kb": 7.6,
+    "formula_count": 11,
+    "sample_formulas": [
+      {
+        "cell": "B14",
+        "label": "Tank Bottom Plate Wetted Area, A_bot",
+        "formula": "=PI()*(B5/2)^2",
+        "cached": "1385.4"
+      },
+      {
+        "cell": "B15",
+        "label": "Total Required DC Protection Current, I_tot",
+        "formula": "=(B14*B6)/1000",
+        "cached": "20.78"
+      },
+      {
+        "cell": "B16",
+        "label": "Total MMO Ribbon Length in Circular Grid",
+        "formula": "=ROUNDUP(B14/B8,0)",
+        "cached": "924"
+      },
+      {
+        "cell": "B17",
+        "label": "Total Ti Conductor Bar Length (12.7x0.9mm)",
+        "formula": "=ROUNDUP(B14/B9,0)",
+        "cached": "462"
+      },
+      {
+        "cell": "B18",
+        "label": "Resistance-Spot Weld Intersections",
+        "formula": "=ROUNDUP((B16/B9),0)",
+        "cached": "308"
+      }
+    ],
+    "display_title": "API RP 651 Aboveground Storage Tank Bottom MMO Titanium Ribbon Grid Workbook",
+    "std": "API RP 651 · AMPP SP0193",
+    "calc_url": "https://dongdongddd2.github.io/api-651-storage-tank-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/mmo-titanium-ribbon-anode.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_API_RP_651_Storage_Tank_Bottom_MMO_Grid_Sizing_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_ASTMG57_Wenner_4Pin_Barnes_Layer_Soil_Survey_2026.xlsx",
+    "sheet_title": "ASTM G57 Wenner Barnes Soil",
+    "headline": "CathPro Open Engineering Workbook — ASTM G57 / IEEE Std 81 Wenner 4-Pin & Barnes 4-Layer Soil Inversion CP Anode MTO",
+    "size_kb": 8.2,
+    "formula_count": 14,
+    "sample_formulas": [
+      {
+        "cell": "B20",
+        "label": "Layer 1 (0 - a1) Exact Wenner / Barnes rho",
+        "formula": "=((4*PI()*B5*B6)/(1+(2*B5)/SQRT(B5^2+4*B13^2)-(2*B5)/SQRT(4*B5^2+4*B13^2)))*100",
+        "cached": "8087.5"
+      },
+      {
+        "cell": "B21",
+        "label": "Layer 2 (a1 - a2) Barnes True Layer rho",
+        "formula": "=IF((1/B8-1/B6)>0.0001,2*PI()*(B7-B5)*(1/(1/B8-1/B6))*100,2*PI()*B7*B8*185)",
+        "cached": "2884.0"
+      },
+      {
+        "cell": "B22",
+        "label": "Layer 3 (a2 - a3) Barnes True Layer rho",
+        "formula": "=IF((1/B10-1/B8)>0.0001,2*PI()*(B9-B7)*(1/(1/B10-1/B8))*100,2*PI()*B9*B10*185)",
+        "cached": "1650.4"
+      },
+      {
+        "cell": "B23",
+        "label": "Layer 4 (a3 - a4) Barnes True Layer rho",
+        "formula": "=IF((1/B12-1/B10)>0.0001,2*PI()*(B11-B9)*(1/(1/B12-1/B10))*100,2*PI()*B11*B12*185)",
+        "cached": "1838.1"
+      },
+      {
+        "cell": "B24",
+        "label": "Lowest-Resistivity Optimal Burial Stratum",
+        "formula": "=MIN(B20,B21,B22,B23)",
+        "cached": "1650.4"
+      }
+    ],
+    "display_title": "ASTM G57 / IEEE Std 81 Wenner 4-Pin Soil Resistivity, Barnes 4-Layer Inversion & Anode Selector Workbook",
+    "std": "ASTM G57 · IEEE Std 81 · ASTM B843",
+    "calc_url": "https://dongdongddd2.github.io/wenner-4pin-barnes-soil-resistivity-cp-selector/",
+    "prod_url": "https://www.cathprocp.com/models/hp-32d5-magnesium-anode.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ASTMG57_Wenner_4Pin_Barnes_Layer_Soil_Survey_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_ASTM_B418_TypeII_AC_Mitigation_Zinc_Ribbon_Sizing_2026.xlsx",
+    "sheet_title": "AC Mitigation Zn Ribbon",
+    "headline": "CathPro Open Engineering Workbook — ASTM B418 Type II / AMPP SP0177 Pipeline AC Mitigation Zinc Ribbon",
+    "size_kb": 7.5,
+    "formula_count": 9,
+    "sample_formulas": [
+      {
+        "cell": "B16",
+        "label": "Total Zinc Ribbon Trench Length, L_tot",
+        "formula": "=B5*B6",
+        "cached": "3200.0"
+      },
+      {
+        "cell": "B17",
+        "label": "Horizontal Earth Resistance, R_h",
+        "formula": "=((B7/100)/(2*PI()*B16))*(LN(4*B16/B12)+LN(B16/B8)-2+(2*B8/B16))",
+        "cached": "0.0173"
+      },
+      {
+        "cell": "B18",
+        "label": "Estimated AC Discharge Current, I_ac",
+        "formula": "=(B9-B10)/MAX(0.05,B17)",
+        "cached": "360.0"
+      },
+      {
+        "cell": "B19",
+        "label": "AC Current Density Check (<= 1.3 A/m)",
+        "formula": "=B18/B16",
+        "cached": "0.1125"
+      },
+      {
+        "cell": "B20",
+        "label": "Total Zinc Ribbon Gross Weight",
+        "formula": "=B16*B13",
+        "cached": "5712.0"
+      }
+    ],
+    "display_title": "ASTM B418 Type II / AMPP SP0177 Pipeline AC Mitigation Diamond Zinc Ribbon Workbook",
+    "std": "ASTM B418 Type II · ISO 18086",
+    "calc_url": "https://dongdongddd2.github.io/ac-mitigation-zinc-ribbon-calculator/",
+    "prod_url": "https://www.cathprocp.com/zinc_ribbon_anodes/zinc.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ASTM_B418_TypeII_AC_Mitigation_Zinc_Ribbon_Sizing_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_ASTM_B843_Buried_Pipeline_Magnesium_Anode_Sizing_2026.xlsx",
+    "sheet_title": "ASTM B843 Mg Sizing",
+    "headline": "CathPro Open Engineering Workbook — ASTM B843 / ISO 15589-1 Buried Pipeline Magnesium Anode Sizing",
+    "size_kb": 7.9,
+    "formula_count": 13,
+    "sample_formulas": [
+      {
+        "cell": "B20",
+        "label": "Total Pipeline Surface Area, A_pipe",
+        "formula": "=PI()*B5*B6",
+        "cached": "28745.6"
+      },
+      {
+        "cell": "B21",
+        "label": "Mean CP Current Demand, I_req",
+        "formula": "=B20*B7*B8",
+        "cached": "12.936"
+      },
+      {
+        "cell": "B22",
+        "label": "Total Charge Requirement, Q_total",
+        "formula": "=B21*B9*8.76",
+        "cached": "2266.3"
+      },
+      {
+        "cell": "B23",
+        "label": "Single Vertical Anode Resistance, R_v",
+        "formula": "=((B10/100)/(2*PI()*B12))*(LN(8*B12/B13)-1)",
+        "cached": "11.25"
+      },
+      {
+        "cell": "B24",
+        "label": "Net Driving Voltage, Delta E",
+        "formula": "=B15-B14",
+        "cached": "0.87"
+      }
+    ],
+    "display_title": "ASTM B843 / ISO 15589-1 Buried Pipeline Prepackaged Magnesium Anode Sizing Workbook",
+    "std": "ASTM B843 (M1C & AZ63B)",
+    "calc_url": "https://dongdongddd2.github.io/astm-b843-magnesium-anode-calculator/",
+    "prod_url": "https://www.cathprocp.com/prepackaged-magnesium-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ASTM_B843_Buried_Pipeline_Magnesium_Anode_Sizing_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_Anode_Export_Crate_20GP_Container_Payload_2026.xlsx",
+    "sheet_title": "Crate & 20GP FCL Planner",
+    "headline": "CathPro Open Engineering Workbook — Multi-SKU Anode Export Plywood Crate & 20GP FCL Container Planner",
+    "size_kb": 7.5,
+    "formula_count": 10,
+    "sample_formulas": [
+      {
+        "cell": "B18",
+        "label": "Line 1 Product Gross Subtotal",
+        "formula": "=B6*B7",
+        "cached": "9720.0"
+      },
+      {
+        "cell": "B19",
+        "label": "Line 2 Product Gross Subtotal",
+        "formula": "=B9*B10",
+        "cached": "2848.0"
+      },
+      {
+        "cell": "B20",
+        "label": "Line 3 Product Gross Subtotal",
+        "formula": "=B12*B13",
+        "cached": "4338.4"
+      },
+      {
+        "cell": "B21",
+        "label": "Combined Anode Assembly Weight",
+        "formula": "=B18+B19+B20",
+        "cached": "16906.4"
+      },
+      {
+        "cell": "B22",
+        "label": "GOVERNING FUMIGATION-FREE CRATE COUNT",
+        "formula": "=ROUNDUP(B18/(B14-B15),0)+ROUNDUP(B19/(B14-B15),0)+ROUNDUP(B20/(B14-B15),0)",
+        "cached": "12"
+      }
+    ],
+    "display_title": "Multi-SKU Sacrificial Anode Export Plywood Crate & 20GP FCL Container Payload Workbook",
+    "std": "Qingdao Crate <= 1,500 kg · 20GP",
+    "calc_url": "https://dongdongddd2.github.io/anode-export-crate-20gp-fcl-planner/",
+    "prod_url": "https://www.cathprocp.com/cathodic-protection-materials-packages.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_Anode_Export_Crate_20GP_Container_Payload_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_BS_EN12496_LNG_Jetty_Dolphin_4Zone_ALWC_Mud_Pile_CP_2026.xlsx",
+    "sheet_title": "LNG Jetty 4-Zone Pile CP",
+    "headline": "CathPro Open Engineering Workbook — BS EN 12496 / DNV-RP-B401 LNG Jetty Dolphin 4-Elevation ALWC & Driven Mud Pile CP",
+    "size_kb": 8.2,
+    "formula_count": 15,
+    "sample_formulas": [
+      {
+        "cell": "B20",
+        "label": "Intertidal Zone Mean Current (52% Duty)",
+        "formula": "=(B5*PI()*B6*B7)*MIN(1,B11*1.35)*0.115*0.52",
+        "cached": "13.15"
+      },
+      {
+        "cell": "B21",
+        "label": "ALWC Low-Water Band Mean Current",
+        "formula": "=(B5*PI()*B6*B8)*MIN(1,B11*1.25)*0.115",
+        "cached": "11.71"
+      },
+      {
+        "cell": "B22",
+        "label": "Bulk Submerged Shaft Mean Current",
+        "formula": "=(B5*PI()*B6*B9)*B11*0.085",
+        "cached": "55.37"
+      },
+      {
+        "cell": "B23",
+        "label": "Driven Bare Seabed Mud Drain Current",
+        "formula": "=(B5*PI()*B6*B10)*1.0*0.022",
+        "cached": "109.48"
+      },
+      {
+        "cell": "B24",
+        "label": "Total Terminal Mean Current, I_mean",
+        "formula": "=B20+B21+B22+B23",
+        "cached": "189.7"
+      }
+    ],
+    "display_title": "BS EN 12496 & DNV-RP-B401 LNG Jetty Breasting/Mooring Dolphin 4-Elevation ALWC & Driven Mud Pile CP Workbook",
+    "std": "BS EN 12496 · DNV-RP-B401",
+    "calc_url": "https://dongdongddd2.github.io/lng-jetty-dolphin-caisson-pile-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/aluminum-sacrificial-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_BS_EN12496_LNG_Jetty_Dolphin_4Zone_ALWC_Mud_Pile_CP_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_BS_EN12496_SWRO_Desalination_Brine_Waterbox_CP_2026.xlsx",
+    "sheet_title": "SWRO Brine & Waterbox CP",
+    "headline": "CathPro Open Engineering Workbook — BS EN 12496 SWRO Desalination Brine Outfall & Noble-Coupled Condenser Waterbox CP",
+    "size_kb": 8.0,
+    "formula_count": 13,
+    "sample_formulas": [
+      {
+        "cell": "B18",
+        "label": "Thermal Current Multiplier (>25 C)",
+        "formula": "=IF(B10>25,1+(B10-25)*0.012,1)",
+        "cached": "1.12"
+      },
+      {
+        "cell": "B19",
+        "label": "Lined Carbon Steel Current / Unit",
+        "formula": "=B6*B7*0.120*B11*B18",
+        "cached": "2.9"
+      },
+      {
+        "cell": "B20",
+        "label": "Coupled Noble Tube-Sheet Drain / Unit",
+        "formula": "=B8*0.185*B11*B18",
+        "cached": "3.48"
+      },
+      {
+        "cell": "B21",
+        "label": "Total Protection Current / Unit",
+        "formula": "=B19+B20",
+        "cached": "6.38"
+      },
+      {
+        "cell": "B22",
+        "label": "Thermal Derated Unit Capacity (>30 C)",
+        "formula": "=B15*IF(B10>30,MAX(0.68,1-0.007*(B10-30)),1)",
+        "cached": "40.87"
+      }
+    ],
+    "display_title": "BS EN 12496 SWRO Desalination 70,000 mg/L Brine Outfall & Noble-Coupled Condenser Waterbox CP Workbook",
+    "std": "BS EN 12496 · SWRO Desalination",
+    "calc_url": "https://dongdongddd2.github.io/swro-desalination-brine-outfall-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/aluminum-sacrificial-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_BS_EN12496_SWRO_Desalination_Brine_Waterbox_CP_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_DNV_RP_B401_Offshore_Anode_Sizing_2026.xlsx",
+    "sheet_title": "DNV-RP-B401 Sizing",
+    "headline": "CathPro Open Engineering Workbook — DNV-RP-B401 Offshore & Subsea HYAL Al-Zn-In Anode Sizing",
+    "size_kb": 8.7,
+    "formula_count": 20,
+    "sample_formulas": [
+      {
+        "cell": "B26",
+        "label": "Mean Coating Breakdown Factor, f_cm",
+        "formula": "=MIN(1, B7 + 0.5*B8*B6)",
+        "cached": "0.17"
+      },
+      {
+        "cell": "B27",
+        "label": "Final Coating Breakdown Factor, f_cf",
+        "formula": "=MIN(1, B7 + B8*B6)",
+        "cached": "0.32"
+      },
+      {
+        "cell": "B28",
+        "label": "Initial Current Demand, I_ci",
+        "formula": "=B5*B9*B7",
+        "cached": "12.6"
+      },
+      {
+        "cell": "B29",
+        "label": "Mean Current Demand, I_cm",
+        "formula": "=B5*B10*B26",
+        "cached": "49.98"
+      },
+      {
+        "cell": "B30",
+        "label": "Final Current Demand, I_cf",
+        "formula": "=B5*B11*B27",
+        "cached": "134.4"
+      }
+    ],
+    "display_title": "DNV-RP-B401 Offshore Jacket & Subsea Structure 3-Regime Anode Sizing Workbook",
+    "std": "DNV-RP-B401 · ISO 15589-2",
+    "calc_url": "https://dongdongddd2.github.io/dnv-rp-b401-anode-calculator/",
+    "prod_url": "https://www.cathprocp.com/aluminum-sacrificial-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_DNV_RP_B401_Offshore_Anode_Sizing_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_DNV_RP_F103_Subsea_Bracelet_Thermal_Attenuation_2026.xlsx",
+    "sheet_title": "DNV-RP-F103 Subsea Bracelet",
+    "headline": "CathPro Open Engineering Workbook — DNV-RP-F103 / ISO 15589-2 Subsea Bracelet Thermal Derating & Hyperbolic Attenuation",
+    "size_kb": 8.5,
+    "formula_count": 17,
+    "sample_formulas": [
+      {
+        "cell": "B20",
+        "label": "Submerged Pipeline External Area",
+        "formula": "=PI()*B6*(B5*1000)",
+        "cached": "30641.8"
+      },
+      {
+        "cell": "B21",
+        "label": "Temperature-Elevated Bare j_eff",
+        "formula": "=IF(B8>25,B12+(B8-25)*0.001,B12)",
+        "cached": "0.085"
+      },
+      {
+        "cell": "B22",
+        "label": "HYAL Thermal Capacity Factor",
+        "formula": "=IF(B8<=30,1,MAX(0.65,1-0.007*(B8-30)))",
+        "cached": "0.825"
+      },
+      {
+        "cell": "B23",
+        "label": "Derated Unit Bracelet Capacity",
+        "formula": "=B17*B22",
+        "cached": "146.85"
+      },
+      {
+        "cell": "B24",
+        "label": "Mean Pipeline Current Demand, I_mean",
+        "formula": "=B20*B10*B21",
+        "cached": "52.09"
+      }
+    ],
+    "display_title": "DNV-RP-F103 Subsea Heated Pipeline Bracelet Thermal Derating & Hyperbolic cosh Attenuation Workbook",
+    "std": "DNV-RP-F103 · ISO 15589-2",
+    "calc_url": "https://dongdongddd2.github.io/subsea-heated-pipeline-bracelet-plet-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/offshore-pipeline-bracelet-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_DNV_RP_F103_Subsea_Bracelet_Thermal_Attenuation_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_DNV_ST0359_Offshore_Wind_Subsea_Cable_JTube_Armour_CP_2026.xlsx",
+    "sheet_title": "Subsea J-Tube & Cable Armour",
+    "headline": "CathPro Open Engineering Workbook — DNV-ST-0359 & DNV-RP-B401 Offshore Wind Submarine Cable J-Tube & Wire Armour CP",
+    "size_kb": 7.9,
+    "formula_count": 13,
+    "sample_formulas": [
+      {
+        "cell": "B18",
+        "label": "External Coated J-Tube Shell Current",
+        "formula": "=(B5*PI()*B6*B7)*B10*0.095",
+        "cached": "76.41"
+      },
+      {
+        "cell": "B19",
+        "label": "Bare Bellmouth & CPS Hardware Current",
+        "formula": "=(B5*B8)*0.110",
+        "cached": "59.4"
+      },
+      {
+        "cell": "B20",
+        "label": "Lower Flooded Bore Throw (~2.5xOD Reach)",
+        "formula": "=(B5*PI()*(B6*0.92)*(2.5*B6))*0.065",
+        "cached": "14.54"
+      },
+      {
+        "cell": "B21",
+        "label": "Total Bonded Cable Wire Armour Drain",
+        "formula": "=B5*B9",
+        "cached": "144.0"
+      },
+      {
+        "cell": "B22",
+        "label": "Total Wind-Farm J-Tube Mean Current",
+        "formula": "=B18+B19+B20+B21",
+        "cached": "294.36"
+      }
+    ],
+    "display_title": "DNV-ST-0359 & DNV-RP-B401 Offshore Wind Submarine Cable J-Tube, Bellmouth & Wire Armour CP Workbook",
+    "std": "DNV-ST-0359 · DNV-RP-B401",
+    "calc_url": "https://dongdongddd2.github.io/subsea-cable-jtube-armour-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/aluminum-sacrificial-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_DNV_ST0359_Offshore_Wind_Subsea_Cable_JTube_Armour_CP_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_EDSunde_Solar_ICCP_Multi_Anode_Groundbed_2026.xlsx",
+    "sheet_title": "E.D. Sunde & Solar ICCP",
+    "headline": "CathPro Open Engineering Workbook — E.D. Sunde Multi-Anode Coke-Breeze Groundbed & Off-Grid Solar ICCP Power Optimizer",
+    "size_kb": 7.9,
+    "formula_count": 12,
+    "sample_formulas": [
+      {
+        "cell": "B18",
+        "label": "Single Coke-Column Dwight Resistance, R_1",
+        "formula": "=(B6/(2*PI()*B7))*(LN((4*B7)/B8)-1)+0.12",
+        "cached": "4.855"
+      },
+      {
+        "cell": "B19",
+        "label": "Baseline Array Sunde Resistance, R_N(base)",
+        "formula": "=(B18/B10)+((B6/(PI()*B10*B9))*LN((2.3*B10)/PI()))",
+        "cached": "1.692"
+      },
+      {
+        "cell": "B20",
+        "label": "Solar-Optimized Sunde Resistance, R_N(opt)",
+        "formula": "=(B18/B11)+((B6/(PI()*B11*B9))*LN((2.3*B11)/PI()))",
+        "cached": "0.727"
+      },
+      {
+        "cell": "B21",
+        "label": "Baseline Continuous DC Input Power",
+        "formula": "=(B5*(B5*(B19+B12+0.15)+2.2))/0.88",
+        "cached": "765.3"
+      },
+      {
+        "cell": "B22",
+        "label": "Solar-Optimized Continuous DC Power",
+        "formula": "=(B5*(B5*(B20+B12+0.15)+2.2))/0.88",
+        "cached": "410.0"
+      }
+    ],
+    "display_title": "E.D. Sunde Multi-Anode Coke-Breeze Groundbed & Off-Grid Solar ICCP I2R Power Optimizer Workbook",
+    "std": "E.D. Sunde · ISO 15589-1 · Solar ICCP",
+    "calc_url": "https://dongdongddd2.github.io/solar-remote-pipeline-wellhead-iccp-power-optimizer/",
+    "prod_url": "https://www.cathprocp.com/mmo-tubular-titanium-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_EDSunde_Solar_ICCP_Multi_Anode_Groundbed_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_EN12496_Seawater_Intake_Pump_Chamber_Screen_CP_2026.xlsx",
+    "sheet_title": "Seawater Intake & Screen CP",
+    "headline": "CathPro Open Engineering Workbook — BS EN 12496 / DNV-RP-B401 Seawater Intake Culvert & Traveling Screen CP",
+    "size_kb": 8.1,
+    "formula_count": 13,
+    "sample_formulas": [
+      {
+        "cell": "B18",
+        "label": "Velocity & Chlorination Bare Steel j_eff",
+        "formula": "=(110+45*MAX(0,B10-1))*B11",
+        "cached": "196.8"
+      },
+      {
+        "cell": "B19",
+        "label": "Coupled CRA / Bronze Cathodic Drain j_cra",
+        "formula": "=75*B11",
+        "cached": "90.0"
+      },
+      {
+        "cell": "B20",
+        "label": "Mean Current Demand per Bay, I_bay",
+        "formula": "=((B7*B8*B18)+(B9*B19))/1000",
+        "cached": "19.16"
+      },
+      {
+        "cell": "B21",
+        "label": "4-Year Charge Demand per Bay, Q_bay",
+        "formula": "=B20*B6*8.766",
+        "cached": "672.0"
+      },
+      {
+        "cell": "B22",
+        "label": "Thermally Derated Unit Capacity",
+        "formula": "=B16*IF(B12<=30,1,1-0.007*(B12-30))",
+        "cached": "41.16"
+      }
+    ],
+    "display_title": "BS EN 12496 Chlorinated Seawater Intake Culvert, Traveling Band Screen & Pump Bay CP Workbook",
+    "std": "BS EN 12496 · DNV-RP-B401",
+    "calc_url": "https://dongdongddd2.github.io/lng-power-seawater-intake-culvert-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/aluminum-sacrificial-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_EN12496_Seawater_Intake_Pump_Chamber_Screen_CP_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_EN50162_ISO21857_DC_Rail_Stray_Current_Mitigation_2026.xlsx",
+    "sheet_title": "EN 50162 DC Stray Current",
+    "headline": "CathPro Open Engineering Workbook — EN 50162 & ISO 21857 DC Metro / Railway Stray-Current Faraday Audit & Mitigation MTO",
+    "size_kb": 7.8,
+    "formula_count": 12,
+    "sample_formulas": [
+      {
+        "cell": "B17",
+        "label": "Circular Holiday Equivalent Radius",
+        "formula": "=SQRT(B10/PI())",
+        "cached": "1.262"
+      },
+      {
+        "cell": "B18",
+        "label": "Holiday Soil Spread Resistance, R_hol",
+        "formula": "=B11/(4*B17)",
+        "cached": "356.7"
+      },
+      {
+        "cell": "B19",
+        "label": "Time-Averaged Holiday Discharge Current",
+        "formula": "=((B7/B18)*B8)/1000",
+        "cached": "0.00037"
+      },
+      {
+        "cell": "B20",
+        "label": "Anodic Faraday Steel Wall Loss Rate",
+        "formula": "=(B19/(B10*0.0001))*1.16",
+        "cached": "0.87"
+      },
+      {
+        "cell": "B21",
+        "label": "UNMITIGATED PIPE PERFORATION TIME",
+        "formula": "=B9/B20",
+        "cached": "10.98"
+      }
+    ],
+    "display_title": "EN 50162 & ISO 21857 DC Metro / Railway Stray-Current Faraday Perforation & Zinc-Ribbon Mitigation Workbook",
+    "std": "EN 50162 · ISO 21857 · ASTM B418",
+    "calc_url": "https://dongdongddd2.github.io/dc-rail-stray-current-pipeline-mitigation-calculator/",
+    "prod_url": "https://www.cathprocp.com/zinc_ribbon_anodes/zinc.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_EN50162_ISO21857_DC_Rail_Stray_Current_Mitigation_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_IEC60228_CP_DC_Cable_VDrop_Shunt_Junction_Box_2026.xlsx",
+    "sheet_title": "CP Cable & Shunt Box Sizing",
+    "headline": "CathPro Open Engineering Workbook — ISO 15589-1 / IEC 60228 CP DC Cable IR Drop & Anode Shunt Junction Box",
+    "size_kb": 8.0,
+    "formula_count": 13,
+    "sample_formulas": [
+      {
+        "cell": "B18",
+        "label": "Copper Temperature Factor at T_op",
+        "formula": "=1+0.00393*(B9-20)",
+        "cached": "1.0786"
+      },
+      {
+        "cell": "B19",
+        "label": "Loop Header Resistance (+ & - Run)",
+        "formula": "=B8*B18*((2*B6)/1000)",
+        "cached": "0.1837"
+      },
+      {
+        "cell": "B20",
+        "label": "Actual Loop Cable IR Voltage Drop",
+        "formula": "=B5*B19",
+        "cached": "8.82"
+      },
+      {
+        "cell": "B21",
+        "label": "Header IR Drop Compliance Check",
+        "formula": "=IF(B20<=B10,\"PASS (Within Budget)\",\"UPSIZE COPPER CROSS-SECTION\")",
+        "cached": "UPSIZE COPPER CROSS-SECTION"
+      },
+      {
+        "cell": "B22",
+        "label": "Nominal Current per Anode Channel",
+        "formula": "=B5/B11",
+        "cached": "4.0"
+      }
+    ],
+    "display_title": "IEC 60228 / ISO 15589-1 CP DC Header Cable IR Voltage Drop & Anode Shunt Junction Box Workbook",
+    "std": "IEC 60228 · ISO 15589-1",
+    "calc_url": "https://dongdongddd2.github.io/cp-cable-voltage-drop-shunt-junction-box-calculator/",
+    "prod_url": "https://www.cathprocp.com/junction-bonding-boxes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_IEC60228_CP_DC_Cable_VDrop_Shunt_Junction_Box_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_IMO_PSPC_IACS_Z8_Ship_Ballast_Tank_3D_Stiffener_CP_2026.xlsx",
+    "sheet_title": "IMO PSPC Ballast Tank CP",
+    "headline": "CathPro Open Engineering Workbook — IMO MSC.215(82) PSPC & IACS UR Z8 Ship Water Ballast Tank 3D Stiffener Anode Sizing",
+    "size_kb": 8.2,
+    "formula_count": 13,
+    "sample_formulas": [
+      {
+        "cell": "B20",
+        "label": "True 3D Stiffened Wetted Area / Tank",
+        "formula": "=B6*B7",
+        "cached": "3712.5"
+      },
+      {
+        "cell": "B21",
+        "label": "Peak Current per Tank (100% Ballasted)",
+        "formula": "=B20*B9*B10",
+        "cached": "20.42"
+      },
+      {
+        "cell": "B22",
+        "label": "Time-Averaged Charge Demand / Tank",
+        "formula": "=B21*B8*B11*8.766",
+        "cached": "581.72"
+      },
+      {
+        "cell": "B23",
+        "label": "Single-Anode H.B. Dwight Resistance",
+        "formula": "=(B12/(2*PI()*B16))*(LN((4*B16)/B17)-1)",
+        "cached": "0.16"
+      },
+      {
+        "cell": "B24",
+        "label": "Single-Anode Peak Output Current",
+        "formula": "=B18/B23",
+        "cached": "1.25"
+      }
+    ],
+    "display_title": "IMO MSC.215(82) PSPC & IACS UR Z8 Ship Water Ballast Tank 3D Stiffener & Non-Sparking U-Bolt Zinc Workbook",
+    "std": "IMO PSPC · IACS UR Z8",
+    "calc_url": "https://dongdongddd2.github.io/ship-ballast-tank-pspc-anode-calculator/",
+    "prod_url": "https://www.cathprocp.com/models/zn23-001-ubolt-ballast-zinc-anode.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_IMO_PSPC_IACS_Z8_Ship_Ballast_Tank_3D_Stiffener_CP_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_IMPA67_MIL18001L_Marine_Hull_Ballast_MTO_2026.xlsx",
+    "sheet_title": "IMPA 67 Drydock MTO",
+    "headline": "CathPro Open Engineering Workbook — IMPA Ch.67 & MIL-DTL-18001L Vessel Hull & Ballast Anode Drydock MTO",
+    "size_kb": 7.5,
+    "formula_count": 10,
+    "sample_formulas": [
+      {
+        "cell": "B14",
+        "label": "Mean Total Vessel Current Demand, I_m",
+        "formula": "=B5*B7",
+        "cached": "149.6"
+      },
+      {
+        "cell": "B15",
+        "label": "Total Drydock Cycle Charge Demand, Q_tot",
+        "formula": "=B14*B6*8.76",
+        "cached": "6552.48"
+      },
+      {
+        "cell": "B16",
+        "label": "GOVERNING ANODE QUANTITY (Even Port/Stbd)",
+        "formula": "=ROUNDUP(B15/(B10*B9)/2,0)*2",
+        "cached": "276"
+      },
+      {
+        "cell": "B17",
+        "label": "Port / Starboard Allocation",
+        "formula": "=B16/2",
+        "cached": "138"
+      },
+      {
+        "cell": "B18",
+        "label": "Total HYAL Aluminum Shipment Gross Weight",
+        "formula": "=B16*B11",
+        "cached": "4195.2"
+      }
+    ],
+    "display_title": "IMPA Chapter 67 & MIL-DTL-18001L Ship Drydock Hull & Ballast Anode MTO Workbook",
+    "std": "IMPA Ch. 67 · MIL-DTL-18001L",
+    "calc_url": "https://dongdongddd2.github.io/ship-hull-rudder-thruster-seachest-anode-calculator/",
+    "prod_url": "https://www.cathprocp.com/models/al16-003-hull-flush-aluminum-anode.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_IMPA67_MIL18001L_Marine_Hull_Ballast_MTO_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_ISO15589_ICCP_DeepWell_Tubular_MMO_Groundbed_2026.xlsx",
+    "sheet_title": "ICCP Deep-Well Groundbed",
+    "headline": "CathPro Open Engineering Workbook — ISO 15589-1 / AMPP SP0169 Deep-Well Tubular MMO Groundbed & T/R Sizing",
+    "size_kb": 7.8,
+    "formula_count": 12,
+    "sample_formulas": [
+      {
+        "cell": "B17",
+        "label": "GOVERNING TUBULAR MMO ANODES IN STRING",
+        "formula": "=MAX(4,ROUNDUP((B5*1.20)/B12,0))",
+        "cached": "11"
+      },
+      {
+        "cell": "B18",
+        "label": "Dwight Coke-Column-to-Earth Resistance",
+        "formula": "=(B7/(2*PI()*B10))*(LN((8*B10)/B9)-1)",
+        "cached": "0.774"
+      },
+      {
+        "cell": "B19",
+        "label": "Internal Coke & Anode Contact Resistance",
+        "formula": "=(B8/(2*PI()*B17*1.0))*LN(B9/0.025)",
+        "cached": "0.008"
+      },
+      {
+        "cell": "B20",
+        "label": "Total Deep-Well Loop Circuit Resistance",
+        "formula": "=B18+B19+B13",
+        "cached": "0.943"
+      },
+      {
+        "cell": "B21",
+        "label": "Required Operating T/R DC Voltage",
+        "formula": "=(B5*B20)+B14",
+        "cached": "38.3"
+      }
+    ],
+    "display_title": "ISO 15589-1 Deep-Well Coke-Breeze Column, Tubular MMO String & Transformer-Rectifier Workbook",
+    "std": "ISO 15589-1 · AMPP SP0169",
+    "calc_url": "https://dongdongddd2.github.io/iccp-groundbed-resistance-rectifier-calculator/",
+    "prod_url": "https://www.cathprocp.com/mmo-tubular-titanium-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ISO15589_ICCP_DeepWell_Tubular_MMO_Groundbed_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_ISO_12696_Concrete_Bridge_Pier_Pile_Jacket_CP_2026.xlsx",
+    "sheet_title": "ISO 12696 Concrete Bridge CP",
+    "headline": "CathPro Open Engineering Workbook — ISO 12696 / AMPP SP0290 Marine Concrete Bridge Pile Jacket CP",
+    "size_kb": 7.8,
+    "formula_count": 11,
+    "sample_formulas": [
+      {
+        "cell": "B18",
+        "label": "Total Jacketed Concrete Surface Area",
+        "formula": "=B5*PI()*B6*B7",
+        "cached": "190.0"
+      },
+      {
+        "cell": "B19",
+        "label": "Total Embedded Steel Rebar Surface Area",
+        "formula": "=B18*B8",
+        "cached": "161.5"
+      },
+      {
+        "cell": "B20",
+        "label": "Total Protection Current Demand, I_tot",
+        "formula": "=(B19*B9)/1000",
+        "cached": "1.94"
+      },
+      {
+        "cell": "B21",
+        "label": "25-Year Faraday Charge Demand, Q_tot",
+        "formula": "=B20*B10*8.76",
+        "cached": "424.43"
+      },
+      {
+        "cell": "B22",
+        "label": "Ribbon Length Required by Spiral Pitch",
+        "formula": "=ROUNDUP((B5*(B7/B11)*PI()*B6)*1.05,0)",
+        "cached": "998"
+      }
+    ],
+    "display_title": "ISO 12696 / AMPP SP0290 Coastal Concrete Bridge Pile Jacket Zinc Ribbon CP Workbook",
+    "std": "ISO 12696 · BS EN 12696",
+    "calc_url": "https://dongdongddd2.github.io/reinforced-concrete-bridge-pier-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/zinc_ribbon_anodes/zinc.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_ISO_12696_Concrete_Bridge_Pier_Pile_Jacket_CP_2026.xlsx"
+  },
+  {
+    "filename": "CathPro_Offshore_Wind_Monopile_External_Internal_CP_2026.xlsx",
+    "sheet_title": "Offshore Wind Monopile CP",
+    "headline": "CathPro Open Engineering Workbook — DNV-RP-B401 & DNV-ST-0126 Offshore Wind Monopile External + Internal CP",
+    "size_kb": 8.1,
+    "formula_count": 14,
+    "sample_formulas": [
+      {
+        "cell": "B21",
+        "label": "External Seawater Wetted Area / WTG",
+        "formula": "=PI()*B7*B8",
+        "cached": "904.8"
+      },
+      {
+        "cell": "B22",
+        "label": "External Mud-Zone Area / WTG",
+        "formula": "=PI()*B7*B9",
+        "cached": "848.2"
+      },
+      {
+        "cell": "B23",
+        "label": "External Mean Current Demand / WTG",
+        "formula": "=(B21*B10*B11)+(B22*0.020*0.50)",
+        "cached": "19.25"
+      },
+      {
+        "cell": "B24",
+        "label": "External Charge Demand / WTG",
+        "formula": "=B23*B6*8.76",
+        "cached": "4552.81"
+      },
+      {
+        "cell": "B25",
+        "label": "GOVERNING EXTERNAL ANODES / WTG",
+        "formula": "=ROUNDUP((B24/(B16*0.90))*1.15,0)",
+        "cached": "16"
+      }
+    ],
+    "display_title": "DNV-RP-B401 & DNV-ST-0126 Offshore Wind XXL Monopile External + Internal CP Workbook",
+    "std": "DNV-RP-B401 · DNV-ST-0126",
+    "calc_url": "https://dongdongddd2.github.io/offshore-wind-monopile-cp-calculator/",
+    "prod_url": "https://www.cathprocp.com/aluminum-sacrificial-anodes.html",
+    "download_url": "https://dongdongddd2.github.io/open-cp-excel-workbooks-library/workbooks/CathPro_Offshore_Wind_Monopile_External_Internal_CP_2026.xlsx"
+  }
+]
